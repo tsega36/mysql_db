@@ -1,0 +1,75 @@
+/* General body styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+    margin: 0;
+  padding: 50px 0; /* optional top/bottom spacing */
+}
+
+/* Form container */
+form {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.1);
+  width: 400px;
+  margin: 0 auto; /* horizontally center the form */
+}
+
+/* Heading */
+h1 {
+  text-align: center; /* horizontal center only */
+  color: #333;
+  margin-bottom: 25px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #555;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Inputs and textarea */
+input[type="text"],
+input[type="number"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Make textarea vertically resizable */
+textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Submit button */
+button {
+  width: 100%;
+  background-color: #007BFF;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease background-color;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Success or feedback message */
+.success {
+  text-align: center;
+  color: green;
+  font-weight: bold;
+  margin-top: 20px;
+}
